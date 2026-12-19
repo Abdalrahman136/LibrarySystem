@@ -47,7 +47,7 @@ namespace Library_System
         {
             Console.WriteLine($"Total Book: {TotalBooks}");
         }
-        protected string GetBookSummary()     // can used in cladd Book and child class but not in main
+        protected string GetBookSummary()     // can used in class Book and child class but not in main
         {
             return ($"title: '{Title}'. Author: '{Author}'");
         }
